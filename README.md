@@ -1,9 +1,9 @@
 ﻿# Disease-Identification
 
-壁画病害识别项目的公开代码仓库。
+Public code repository for the mural damage identification project.
 
-本仓库仅公开项目源码、训练入口、安装配置、环境说明和数据可用性声明。原始壁画影像、完整人工标注、评价结果表、预测中间文件、训练日志、论文图件和大型模型权重不公开上传。它们受到文保安全、版权、体积或内部评价协议限制。
+This repository only makes the project source code, training entry points, installation setup, environment description, and data availability statements public. Original mural images, full manual annotations, evaluation result tables, intermediate prediction files, training logs, paper figures, and large model weights are not uploaded publicly. They are restricted due to cultural preservation safety, copyright, file size, or internal evaluation policies.
 
-完整实验档案保存在作者处。符合条件的科研复现申请可联系作者，在审核用途后获取受限材料。
+Complete experiment records are kept by the authors. Researchers who meet the criteria for reproduction can contact the authors to request access to restricted materials after their intended use is reviewed.
 
-请先阅读 src/README.md、src/INSTALL.md、environment/software_environment.json 和 DATA_AVAILABILITY.md。由于训练数据和权重未包含在仓库中，不能直接在空环境中重跑全部实验。
+Please read src/README.md, src/INSTALL.md, environment/software_environment.json, and DATA_AVAILABILITY.md first. Since the training data and weights are not included in the repository, you cannot directly rerun all experiments from an empty environment.
