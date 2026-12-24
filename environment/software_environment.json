@@ -1,0 +1,12 @@
+{
+  "python": "3.10.19",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "torch": "2.11.0.dev20260107+cu128",
+  "torchvision": "0.25.0.dev20260107+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "scipy": "1.15.3",
+  "opencv": "4.9.0",
+  "pandas": "2.3.3",
+  "ultralytics": "8.3.230"
+}
